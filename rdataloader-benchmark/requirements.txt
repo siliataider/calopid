@@ -1,0 +1,2 @@
+root  # always the latest ROOT from PyPI, no version pin
+# TODO: the other dependencies
