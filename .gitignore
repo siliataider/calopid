@@ -4,3 +4,4 @@
 *.pdf
 *.csv
 plots/
+__pycache__/

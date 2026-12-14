@@ -1,2 +1,9 @@
 root  # always the latest ROOT from PyPI, no version pin
-# TODO: the other dependencies
+# Same versions as the upstream requirements.txt: the model is a Keras 3.4 file
+tensorflow==2.17.0
+keras==3.4.1
+numpy==1.26.4
+pandas==2.2.2
+uproot==5.3.10
+awkward==2.6.6
+scikit-learn
